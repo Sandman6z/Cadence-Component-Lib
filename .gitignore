@@ -1,0 +1,15 @@
+# Cadence journals and generated logs
+*.jrl
+*.jrl,[0-9]*
+*.log
+*.log,[0-9]*
+master.tag
+
+# Local backups, lock files and temporary files
+*.bak
+*.lck
+*.tmp
+
+# Populated directories no longer need their initial placeholders
+/footprints/.gitkeep
+/padstacks/.gitkeep
